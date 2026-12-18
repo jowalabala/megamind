@@ -16,13 +16,13 @@
     "@mm/db": "workspace:*",
     "@mm/ingest": "workspace:*",
     "@mm/realtime": "workspace:*",
-    "ws": "^8.18.0"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "@mm/awareness": "workspace:*",
     "@mm/bridge": "workspace:*",
     "@types/ws": "^8.18.0",
-    "tsx": "^4.20.0"
+    "tsx": "^4.23.16"
   },
   "exports": {
     ".": "./src/gateway.ts"
