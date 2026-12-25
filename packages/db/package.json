@@ -22,11 +22,11 @@
   "dependencies": {
     "drizzle-orm": "~0.45.2",
     "pg": "^8.16.0",
-    "pg-boss": "^12.30.0"
+    "pg-boss": "^12.43.0"
   },
   "devDependencies": {
     "@testcontainers/postgresql": "^11.14.0",
     "@types/pg": "^8.15.0",
-    "tsx": "^4.20.0"
+    "tsx": "^4.23.16"
   }
 }
